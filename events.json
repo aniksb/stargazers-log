@@ -1,0 +1,20 @@
+[
+  {
+    "name": "vitejs/vite",
+    "url": "https://github.com/vitejs/vite",
+    "description": "Next generation frontend tooling.",
+    "starredAt": "2025-02-14"
+  },
+  {
+    "name": "microsoft/TypeScript",
+    "url": "https://github.com/microsoft/TypeScript",
+    "description": "A strongly typed programming language that builds on JavaScript.",
+    "starredAt": "2025-01-28"
+  },
+  {
+    "name": "golang/go",
+    "url": "https://github.com/golang/go",
+    "description": "The Go programming language.",
+    "starredAt": "2024-12-09"
+  }
+]
